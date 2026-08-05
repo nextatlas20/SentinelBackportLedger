@@ -1,0 +1,162 @@
+{
+  "release_line": "lts-4.2",
+  "generated": "2026-09-01",
+  "components": {
+    "auth-proxy": {
+      "lts_4_2": "supported",
+      "owner": "edge"
+    },
+    "ledger-core": {
+      "lts_4_2": "supported",
+      "owner": "core"
+    },
+    "report-engine": {
+      "lts_4_2": "supported",
+      "owner": "insights"
+    },
+    "webhook-dispatcher": {
+      "lts_4_2": "supported",
+      "owner": "integrations"
+    },
+    "tenant-admin": {
+      "lts_4_2": "supported",
+      "owner": "console"
+    },
+    "billing-sync": {
+      "lts_4_2": "eol",
+      "replacement": "ledger-core"
+    },
+    "ui-shell": {
+      "lts_4_2": "supported",
+      "owner": "console"
+    }
+  },
+  "advisories": [
+    {
+      "cve": "CVE-2026-30501",
+      "component": "tenant-admin",
+      "severity": "high",
+      "published": "2026-08-02",
+      "title": "Role binding scope is not narrowed for delegated administrators"
+    },
+    {
+      "cve": "CVE-2026-30622",
+      "component": "report-engine",
+      "severity": "medium",
+      "published": "2026-08-23",
+      "title": "Renderer keeps a stale locale cache between tenants"
+    },
+    {
+      "cve": "CVE-2026-30744",
+      "component": "webhook-dispatcher",
+      "severity": "high",
+      "published": "2026-08-18",
+      "title": "Retry budget resets after a 502 response from the receiver"
+    },
+    {
+      "cve": "CVE-2026-30811",
+      "component": "ledger-core",
+      "severity": "critical",
+      "published": "2026-08-12",
+      "title": "Settlement window guard can be bypassed with a zero-length batch"
+    },
+    {
+      "cve": "CVE-2026-30933",
+      "component": "ledger-core",
+      "severity": "high",
+      "published": "2026-08-07",
+      "title": "Currency drift accepted when the first entry is a fee line"
+    },
+    {
+      "cve": "CVE-2026-31044",
+      "component": "ledger-core",
+      "severity": "medium",
+      "published": "2026-08-20",
+      "title": "Rounding drift accumulates on multi-currency settlements"
+    },
+    {
+      "cve": "CVE-2026-31250",
+      "component": "tenant-admin",
+      "severity": "low",
+      "published": "2026-08-26",
+      "title": "Audit note omits the acting administrator display name"
+    },
+    {
+      "cve": "CVE-2026-31288",
+      "component": "report-engine",
+      "severity": "medium",
+      "published": "2026-08-12",
+      "title": "Render depth is unbounded for nested tenant templates"
+    },
+    {
+      "cve": "CVE-2026-31319",
+      "component": "billing-sync",
+      "severity": "high",
+      "published": "2026-08-21",
+      "title": "Reconciliation drift window is ignored for archived invoices"
+    },
+    {
+      "cve": "CVE-2026-31402",
+      "component": "ledger-core",
+      "severity": "critical",
+      "published": "2026-08-04",
+      "title": "Settlement window limit is not enforced for replayed batches"
+    },
+    {
+      "cve": "CVE-2026-31455",
+      "component": "auth-proxy",
+      "severity": "high",
+      "published": "2026-08-05",
+      "title": "Clock skew tolerance is applied before signature verification"
+    },
+    {
+      "cve": "CVE-2026-31501",
+      "component": "tenant-admin",
+      "severity": "critical",
+      "published": "2026-08-03",
+      "title": "Delegated admin can rebind a role outside its tenant scope"
+    },
+    {
+      "cve": "CVE-2026-31577",
+      "component": "webhook-dispatcher",
+      "severity": "high",
+      "published": "2026-08-27",
+      "title": "Dispatcher follows redirects to unregistered callback hosts"
+    },
+    {
+      "cve": "CVE-2026-31603",
+      "component": "auth-proxy",
+      "severity": "critical",
+      "published": "2026-08-05",
+      "title": "Token claims are accepted after the signing key was rotated out"
+    },
+    {
+      "cve": "CVE-2026-31655",
+      "component": "webhook-dispatcher",
+      "severity": "critical",
+      "published": "2026-08-05",
+      "title": "Delivery worker keeps secrets in the retry payload"
+    },
+    {
+      "cve": "CVE-2026-31712",
+      "component": "report-engine",
+      "severity": "high",
+      "published": "2026-08-14",
+      "title": "Report renderer escapes user labels only on the first page"
+    },
+    {
+      "cve": "CVE-2026-31820",
+      "component": "ledger-core",
+      "severity": "high",
+      "published": "2026-08-22",
+      "title": "Settlement replay accepts a tampered batch signature"
+    },
+    {
+      "cve": "CVE-2026-31999",
+      "component": "auth-proxy",
+      "severity": "critical",
+      "published": "2026-08-23",
+      "title": "Signature cache survives a key revocation on the 4.1 line"
+    }
+  ]
+}

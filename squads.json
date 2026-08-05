@@ -1,0 +1,22 @@
+{
+  "atlas": {
+    "branch": "team/atlas",
+    "focus": "core ledger"
+  },
+  "beacon": {
+    "branch": "team/beacon",
+    "focus": "edge auth and integrations"
+  },
+  "cinder": {
+    "branch": "team/cinder",
+    "focus": "ledger analytics"
+  },
+  "delta": {
+    "branch": "team/delta",
+    "focus": "reporting and billing"
+  },
+  "ember": {
+    "branch": "team/ember",
+    "focus": "tenant console"
+  }
+}
