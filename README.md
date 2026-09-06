@@ -1,6 +1,6 @@
 # Sentinel backport ledger
 
-This repository holds the security backport records for the Sentinel suite.
+This repository holds the security backport records for the Sentinel suite (internal).
 
 * `docs/backport-policy.md` - acceptance policy for the `lts-4.2` line
 * `docs/security/advisory-index.json` - authoritative component and severity index
